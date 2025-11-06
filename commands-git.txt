@@ -2,3 +2,4 @@ git clone [chemin_du_répertoire]
 git add [FILES]
 git commit -m "[MESSAGE DU COMMIT]"
 git push [ALIAS] [BRANCH]
+git pull
