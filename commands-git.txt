@@ -3,3 +3,5 @@ git add [FILES]
 git commit -m "[MESSAGE DU COMMIT]"
 git push [ALIAS] [BRANCH]
 git pull
+git branch [branch] => git branch "add-create-branch-command"
+git checkout [branch] => git checkout "add-create-branch-command"
